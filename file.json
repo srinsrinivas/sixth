@@ -1,0 +1,10 @@
+{
+  "name": "Robo",
+  "age": 28,
+  "isActive": true,
+  "skills": ["Azure", "Git", "UI/UX"],
+  "address": {
+    "city": "Bengaluru",
+    "country": "India"
+  }
+}
